@@ -2,7 +2,7 @@
 
 A focused routine runner. Create a routine, add timed steps, tap start, and follow a step-by-step countdown. Streaks track how consistently you show up.
 
-Built during the Forward Deployed Engineering Bootcamp with [Sprint Zero](https://github.com/yousuf-labs/sprint-zero), an agent-driven workflow that goes from a one-line idea to a scoped PRD, API contract and working MVP.
+Built during the Forward Deployed Engineering Bootcamp ([multi-agent-course](https://github.com/hamzafarooq/multi-agent-course)) with Sprint Zero, an agent-driven workflow that goes from a one-line idea to a scoped PRD, API contract and working MVP.
 
 ## Features
 

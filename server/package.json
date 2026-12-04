@@ -1,0 +1,18 @@
+{
+  "name": "timeroutine-server",
+  "version": "1.0.0",
+  "description": "TimeRoutine MVP backend — Express + SQLite + Supabase Auth",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.1.0"
+  }
+}
